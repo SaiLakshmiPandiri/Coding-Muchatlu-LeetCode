@@ -36,6 +36,7 @@ Daily LeetCode & DSA solutions in Python with Telugu video explanations by Codin
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [Python](./Easy/0217_Contains_Duplicate/solution.py) | [Watch in Telugu](https://sailakshmi) |
 | 0219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | [Python](./Easy/0219_Contains_Duplicate_II/solution.py) | [Watch in Telugu](https://youtu.be/0V2zN3MB9lA) |
 | 0232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | [Python](./Easy/0232_Implement_Queue_using_Stacks/solution.py) | [Watch in Telugu](https://youtu.be/NWtS-ClvsdI) |
+| 0234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | [Python](./Easy/0234_Palindrome_Linked_List/solution.py) | [Watch in Telugu](https://youtu.be/LEETCODE234) |
 | 0242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [Python](./Easy/0242_Valid_Anagram/solution.py) | [Watch in Telugu](https://youtu.be/tCAAmYsdnFA) |
 | 0342 | [Power of Four](https://leetcode.com/problems/power-of-four/) | Easy | [Python](./Easy/0342_Power_of_Four/solution.py) | [Watch in Telugu](https://youtube.com/shorts/-UfhBXMLsGo) |
 | 0349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | [Python](./Easy/0349_Intersection_of_Two_Arrays/solution.py) | [Watch in Telugu](https://youtu.be/3oUc7L9_ET0) |
