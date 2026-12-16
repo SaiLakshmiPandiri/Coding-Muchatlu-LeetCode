@@ -45,6 +45,7 @@ Daily LeetCode & DSA solutions in Python with Telugu video explanations by Codin
 | 0412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | [Python](./Easy/0412_Fizz_Buzz/solution.py) | [Watch in Telugu](https://youtu.be/iH43qX79D7s) |
 | 0453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | Medium | [Python](./Medium/0453_Minimum_Moves_to_Equal_Array_Elements/solution.py) | [Watch in Telugu](https://youtu.be/4Fck9Gwh2ow) |
 | 0462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Medium | [Python](./Medium/0462_Minimum_Moves_to_Equal_Array_Elements_II/solution.py) | [Watch in Telugu](https://youtu.be/QHu9coS8G1g) |
+| 0704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | [Python](./Easy/0704_Binary_Search/solution.py) | [Watch in Telugu](https://youtu.be/oAFo2KTqkRo) |
 | 0709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | [Python](./Easy/0709_To_Lower_Case/solution.py) | [Watch in Telugu](https://youtube.com/shorts/ub_onyLIXp0) |
 | 0771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Easy | [Python](./Easy/0771_Jewels_and_Stones/solution.py) | [Watch in Telugu](https://youtu.be/9TtzTNMMmGM) |
 | 0856 | [Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | Medium | [Python](./Medium/0856_Score_of_Parentheses/solution.py) | [Watch in Telugu](https://youtu.be/c2MuWnPuNq4) |
