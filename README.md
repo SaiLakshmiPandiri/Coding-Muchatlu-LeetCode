@@ -39,7 +39,7 @@ Daily LeetCode & DSA solutions in Python with Telugu video explanations by Codin
 | 0206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | [Python](./Easy/0206_Reverse_Linked_List/solution.py) | [Watch in Telugu](https://youtu.be/TXMG-DX8Hz4) |
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [Python](./Easy/0217_Contains_Duplicate/solution.py) | [Watch in Telugu](https://sailakshmi) |
 | 0219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | [Python](./Easy/0219_Contains_Duplicate_II/solution.py) | [Watch in Telugu](https://youtu.be/0V2zN3MB9lA) |
-| 0231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | [Python](./Easy/0231_Power_of_Two/solution.py) | [Watch in Telugu](https://youtube.com/shorts/ErbUDiJvtRs?feature=share) |
+| 0231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | [Python](./Easy/0231_Power_of_Two/solution.py) | [Watch in Telugu](https://youtube.com/shorts/bY0fzwDLyW8) |
 | 0232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | [Python](./Easy/0232_Implement_Queue_using_Stacks/solution.py) | [Watch in Telugu](https://youtu.be/NWtS-ClvsdI) |
 | 0234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | [Python](./Easy/0234_Palindrome_Linked_List/solution.py) | [Watch in Telugu](https://youtu.be/7VIXv7QcFNA) |
 | 0242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [Python](./Easy/0242_Valid_Anagram/solution.py) | [Watch in Telugu](https://youtu.be/tCAAmYsdnFA) |
